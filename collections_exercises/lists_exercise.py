@@ -1,30 +1,30 @@
-mylist=[1,2,3,4,4]
-print(type(mylist))
-print(mylist[0])
-print(len(mylist))
+mylist=[1,2,3,4,4]  # define a list with duplicate values
+print(type(mylist)) # print type of the list
+print(mylist[0])   # print the first item in the list
+print(len(mylist)) # print the length of the list
 
 # add item to the list (append)
-# mylist.append(10)
-# print(mylist)
+mylist.append(10)
+print(mylist)
 
-#remove item from the list (remove)
-# mylist.remove(4)
-# print(mylist)
+# remove item from the list (remove)
+mylist.remove(4)
+print(mylist)
 
-# remove at last index 
-# mylist.pop()
-# print(mylist)
+# remove at last index
+mylist.pop()
+print(mylist)
 
-# mylist.pop(2)
-# print(mylist)
+mylist.pop(2)
+print(mylist)
 
 # del and pop are depend on the index --- and remove depend of the value itself....
 
-# del mylist[0]
-# print(mylist)
+del mylist[0]
+print(mylist)
 
-# mylist.clear()
-# print(mylist)
+mylist.clear()
+print(mylist)
 
 fruit_list=['banana' , 'apple' , 'orange' ,'kiwi']
 fruit_list.append('grape')
